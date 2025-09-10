@@ -293,7 +293,7 @@ class Connection
      *
      * @param ConnectionOptions $options Connection options object.
      */
-    public function __construct(ConnectionOptions $options = null)
+    public function __construct(ConnectionOptions|null $options = null)
     {
         $this->pings         = 0;
         $this->pubs          = 0;
