@@ -10,8 +10,9 @@
     "require-dev": {
         "phpunit/phpunit": "5.*",
         "phpspec/phpspec": "^3.0",
-        "satooshi/php-coveralls": "2.0.x-dev",
-        "leanphp/phpspec-code-coverage": "^3.2@dev"
+        "satooshi/php-coveralls": "2.2.x-dev",
+        "leanphp/phpspec-code-coverage": "^3.2@dev",
+        "slevomat/coding-standard": "^8.22.0"
     },
     "authors": [
         {
@@ -42,6 +43,11 @@
         "psr-0": {
             "Nats": "src",
             "Nats\\Test": "src"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true
         }
     }
 }
